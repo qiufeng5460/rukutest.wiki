@@ -1,6 +1,6 @@
 Welcome to the rukutest wiki!
 
-V1.0.0:
+V1.0.3:
 
 1.前端实现文章列表和详细页，使用wxParse插件实现在小程序中解析html；
 
